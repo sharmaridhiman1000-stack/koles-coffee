@@ -1,0 +1,795 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KOLE'S COFFEE — No Compromise</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            <span class="brand-name">KOLE'S COFFEE<sup>®</sup></span>
+            <span class="brand-founder">BY RIDHIMAN SHARMA</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">HOME</a>
+            <a href="#menu">THE MENU</a>
+            <a href="#story">OUR STORY</a>
+        </nav>
+
+        <button class="order-btn" id="cartToggle">
+            YOUR BAG [<span id="cartCount">0</span>] ↗
+        </button>
+
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- MAIN WEBSITE -->
+
+    <main id="home">
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-copy">
+
+                <div class="hero-label">
+                    <span class="orange-dot"></span>
+                    INDEPENDENT COFFEE CULTURE / EST. 2026
+                </div>
+
+                <h1>
+                    COFFEE<span>.</span>
+                    <br>
+                    <span class="outline-text">NO</span>
+                    <span class="orange-text">COMPROMISE.</span>
+                </h1>
+
+                <p class="hero-description">
+                    No fancy talk. No ordinary coffee.
+                    Just seriously good brews and people
+                    who get it.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#menu" class="primary-btn">
+                        FIND YOUR BREW ↗
+                    </a>
+
+                    <span class="side-note">
+                        GOOD COFFEE.<br>
+                        ZERO NONSENSE.
+                    </span>
+
+                </div>
+
+                <div class="hero-bottom">
+                    <span>01 — MADE FOR THE EVERYDAY</span>
+                    <span>SCROLL TO EXPLORE ↓</span>
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="photo-frame">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1400"
+                        alt="Freshly brewed coffee"
+                    >
+
+                    <div class="photo-stamp">
+                        <span>FRESH</span>
+                        <span>ALWAYS.</span>
+                    </div>
+
+                </div>
+
+                <div class="vertical-note">
+                    CRAFTED WITH CHARACTER — KOLE'S COFFEE
+                </div>
+
+                <div class="floating-number">
+                    001
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MOVING BRAND STRIP -->
+
+        <section class="marquee">
+
+            <div class="marquee-track">
+
+                <span>
+                    GOOD COFFEE ONLY ✳ NO COMPROMISE ✳ STAY CAFFEINATED ✳
+                </span>
+
+                <span>
+                    GOOD COFFEE ONLY ✳ NO COMPROMISE ✳ STAY CAFFEINATED ✳
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENU SECTION -->
+
+        <section class="menu-section" id="menu">
+
+            <div class="menu-heading">
+
+                <div class="menu-intro">
+
+                    <span class="section-number">
+                        02 — THE MENU / 12 SIGNATURE BREWS
+                    </span>
+
+                    <h2>THE GOOD <span>STUFF.</span></h2>
+
+                    <p>
+                        YOUR DAILY FIX. YOUR NEW FAVOURITE.<br>
+                        NO COMPROMISE, JUST GOOD COFFEE.
+                    </p>
+
+                </div>
+
+                <div class="menu-stamp">
+                    KOLE'S<br>PICKS ✳
+                </div>
+
+            </div>
+
+
+            <!-- CATEGORY FILTERS -->
+
+            <div class="menu-filters">
+
+                <button class="filter-btn active" data-filter="all">
+                    ALL DRINKS <span>12</span>
+                </button>
+
+                <button class="filter-btn" data-filter="classics">
+                    THE CLASSICS
+                </button>
+
+                <button class="filter-btn" data-filter="signatures">
+                    SIGNATURES
+                </button>
+
+                <button class="filter-btn" data-filter="cold">
+                    COLD CLUB
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+
+            <div class="product-grid">
+
+
+                <!-- CLASSICS -->
+
+                <article class="product-card" data-category="classics">
+
+                    <div class="product-image">
+                        <img src="koles-assets/espresso.jpg" alt="Kole's Espresso">
+                        <span class="product-tag">01 / CLASSIC</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>ESPRESSO</h3>
+                        <span class="price">₹160</span>
+                    </div>
+
+                    <p>Bold, rich and straight to the point.</p>
+
+                    <button class="add-btn" data-name="ESPRESSO" data-price="160">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="classics">
+
+                    <div class="product-image">
+                        <img src="koles-assets/cappuccino.jpg" alt="Kole's Cappuccino">
+                        <span class="product-tag">02 / CLASSIC</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>CAPPUCCINO</h3>
+                        <span class="price">₹180</span>
+                    </div>
+
+                    <p>Rich espresso, silky milk and a soft foam finish.</p>
+
+                    <button class="add-btn" data-name="CAPPUCCINO" data-price="180">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="classics">
+
+                    <div class="product-image">
+                        <img src="koles-assets/americano.jpg" alt="Kole's Americano">
+                        <span class="product-tag">03 / CLASSIC</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>AMERICANO</h3>
+                        <span class="price">₹170</span>
+                    </div>
+
+                    <p>Espresso and water. Clean, smooth and uncomplicated.</p>
+
+                    <button class="add-btn" data-name="AMERICANO" data-price="170">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="classics">
+
+                    <div class="product-image">
+                        <img src="koles-assets/flat-white.jpg" alt="Kole's Flat White">
+                        <span class="product-tag">04 / CLASSIC</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>FLAT WHITE</h3>
+                        <span class="price">₹190</span>
+                    </div>
+
+                    <p>Double espresso with beautifully textured milk.</p>
+
+                    <button class="add-btn" data-name="FLAT WHITE" data-price="190">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+
+                <!-- SIGNATURES -->
+
+                <article class="product-card" data-category="signatures">
+
+                    <div class="product-image">
+                        <img src="koles-assets/spanish-latte.jpg" alt="Kole's Spanish Latte">
+                        <span class="product-tag">05 / SIGNATURE</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>SPANISH LATTE</h3>
+                        <span class="price">₹220</span>
+                    </div>
+
+                    <p>Espresso meets creamy sweetness. A Kole's favourite.</p>
+
+                    <button class="add-btn" data-name="SPANISH LATTE" data-price="220">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="signatures">
+
+                    <div class="product-image">
+                        <img src="koles-assets/caramel-macchiato.jpg" alt="Kole's Caramel Macchiato">
+                        <span class="product-tag">06 / SIGNATURE</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>CARAMEL MACCHIATO</h3>
+                        <span class="price">₹240</span>
+                    </div>
+
+                    <p>Espresso, creamy milk and a caramel finish.</p>
+
+                    <button class="add-btn" data-name="CARAMEL MACCHIATO" data-price="240">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="signatures">
+
+                    <div class="product-image">
+                        <img src="koles-assets/vanilla-latte.jpg" alt="Kole's Vanilla Latte">
+                        <span class="product-tag">07 / SIGNATURE</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>VANILLA LATTE</h3>
+                        <span class="price">₹220</span>
+                    </div>
+
+                    <p>Espresso, velvety milk and a touch of vanilla.</p>
+
+                    <button class="add-btn" data-name="VANILLA LATTE" data-price="220">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="signatures">
+
+                    <div class="product-image">
+                        <img src="koles-assets/cafe-mocha.jpg" alt="Kole's Cafe Mocha">
+                        <span class="product-tag">08 / SIGNATURE</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>CAFE MOCHA</h3>
+                        <span class="price">₹230</span>
+                    </div>
+
+                    <p>Chocolate, espresso and milk. A little indulgence.</p>
+
+                    <button class="add-btn" data-name="CAFE MOCHA" data-price="230">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+
+                <!-- COLD CLUB -->
+
+                <article class="product-card" data-category="cold">
+
+                    <div class="product-image">
+                        <img src="koles-assets/cold-brew.jpg" alt="Kole's Cold Brew">
+                        <span class="product-tag">09 / COLD CLUB</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>COLD BREW</h3>
+                        <span class="price">₹200</span>
+                    </div>
+
+                    <p>Slow-steeped, smooth and seriously refreshing.</p>
+
+                    <button class="add-btn" data-name="COLD BREW" data-price="200">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="cold">
+
+                    <div class="product-image">
+                        <img src="koles-assets/iced-americano.jpg" alt="Kole's Iced Americano">
+                        <span class="product-tag">10 / COLD CLUB</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>ICED AMERICANO</h3>
+                        <span class="price">₹180</span>
+                    </div>
+
+                    <p>Bold espresso over ice. Nothing extra.</p>
+
+                    <button class="add-btn" data-name="ICED AMERICANO" data-price="180">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="cold">
+
+                    <div class="product-image">
+                        <img src="koles-assets/iced-caramel-latte.jpg" alt="Kole's Iced Caramel Latte">
+                        <span class="product-tag">11 / COLD CLUB</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>ICED CARAMEL LATTE</h3>
+                        <span class="price">₹230</span>
+                    </div>
+
+                    <p>Cold espresso, smooth milk and caramel sweetness.</p>
+
+                    <button class="add-btn" data-name="ICED CARAMEL LATTE" data-price="230">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="cold">
+
+                    <div class="product-image">
+                        <img src="koles-assets/coffee-frappe.jpg" alt="Kole's Coffee Frappe">
+                        <span class="product-tag">12 / COLD CLUB</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>COFFEE FRAPPE</h3>
+                        <span class="price">₹250</span>
+                    </div>
+
+                    <p>Blended coffee goodness, cold and creamy.</p>
+
+                    <button class="add-btn" data-name="COFFEE FRAPPE" data-price="250">
+                        ADD TO BAG +
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+<!-- OUR STORY SECTION -->
+<section class="story-section" id="story">
+
+    <div class="story-top">
+        <p class="section-label">KOLE'S COFFEE® / THE PHILOSOPHY</p>
+        <p class="story-number">EST. KOLE'S / 001</p>
+    </div>
+
+    <div class="story-heading">
+        <h2>NOT JUST<br>COFFEE. A<br><span>STANDARD.</span></h2>
+    </div>
+
+    <div class="story-content">
+
+        <div class="story-image">
+            <img src="koles-assets/espresso.jpg"
+                 alt="KOLE'S COFFEE espresso">
+        </div>
+
+        <div class="story-text">
+
+            <p class="story-small">THE IDEA BEHIND THE CUP</p>
+
+            <h3>COFFEE.<br>NO COMPROMISE.</h3>
+
+            <p>
+                KOLE'S COFFEE was built around a simple belief:
+                great coffee should never be ordinary.
+            </p>
+
+            <p>
+                We are an online-first coffee brand bringing
+                together bold flavour, thoughtful presentation
+                and an identity that stands apart.
+            </p>
+
+            <p>
+                No unnecessary noise. No compromise on the
+                experience. Just coffee, done with intention.
+            </p>
+
+            <div class="story-founder">
+                <span>THE BRAND</span>
+                <strong>BY RIDHIMAN SHARMA</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="story-bottom">
+        <span>KOLE'S COFFEE®</span>
+        <span>BUILT ON TASTE. DEFINED BY IDENTITY.</span>
+    </div>
+
+</section>
+
+
+<section class="founder-feature">
+    <img
+        src="koles-assets/founder-antarctica.png"
+        alt="Ridhiman Sharma — Founder of KOLE'S COFFEE in Antarctica"
+    >
+</section>
+
+
+<section class="founder-section">
+    <div class="founder-photo">
+        <img src="koles-assets/founder-portrait.png"
+             alt="Ridhiman Sharma, founder of KOLE'S COFFEE">
+    </div>
+
+    <div class="founder-copy">
+        <p class="section-label">KOLE'S COFFEE® / THE FOUNDER'S STORY</p>
+
+        <h2>
+            ONE COLD.<br>
+            ONE IDEA.<br>
+            <span>ONE COFFEE BRAND.</span>
+        </h2>
+
+        <p>
+            Every great brand has an origin story. Ours started with a cold.
+        </p>
+
+        <p>
+            Ridhiman Sharma went to Antarctica, caught a cold,
+            and came back with an unexpected thought —
+            why not start his own coffee brand?
+        </p>
+
+        <p>
+            What began as an unfortunate encounter with freezing
+            temperatures turned into KOLE'S COFFEE® — a brand
+            built on one simple belief: great coffee should never
+            be ordinary.
+        </p>
+
+        <div class="founder-signature">
+            <strong>RIDHIMAN SHARMA</strong>
+            <span>FOUNDER, KOLE'S COFFEE®</span>
+        </div>
+    </div>
+</section>
+
+
+    </main>
+
+
+    <!-- CHECKOUT SECTION: OUTSIDE MAIN -->
+
+    <section class="checkout-section" id="checkoutSection" hidden>
+
+        <div class="checkout-container">
+
+            <div class="checkout-heading">
+
+                <p class="section-label">
+                    KOLE'S COFFEE® / CHECKOUT
+                </p>
+
+                <h2>
+                    YOUR ORDER.<br>
+                    YOUR WAY.
+                </h2>
+
+                <p>
+                    Almost there. Tell us where to deliver your coffee.
+                </p>
+
+            </div>
+
+
+            <form id="checkoutForm">
+
+                <div class="checkout-fields">
+
+                    <h3>DELIVERY DETAILS</h3>
+
+                    <label for="customerName">FULL NAME</label>
+
+                    <input
+                        type="text"
+                        id="customerName"
+                        placeholder="Your name"
+                        required
+                    >
+
+
+                    <label for="customerPhone">PHONE NUMBER</label>
+
+                    <input
+                        type="tel"
+                        id="customerPhone"
+                        placeholder="10-digit mobile number"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        required
+                    >
+
+
+                    <label for="customerAddress">DELIVERY ADDRESS</label>
+
+                    <textarea
+                        id="customerAddress"
+                        placeholder="House no., street, area, city, PIN code"
+                        rows="4"
+                        required
+                    ></textarea>
+
+
+                    <label for="orderNotes">ORDER NOTES (OPTIONAL)</label>
+
+                    <textarea
+                        id="orderNotes"
+                        placeholder="Any special instructions?"
+                        rows="2"
+                    ></textarea>
+
+                </div>
+
+
+                <div class="checkout-summary">
+
+                    <h3>ORDER SUMMARY</h3>
+
+                    <div id="checkoutItems"></div>
+
+                    <div class="checkout-total">
+
+                        <span>TOTAL</span>
+
+                        <strong id="checkoutTotal">₹0</strong>
+
+                    </div>
+
+
+                    <button type="submit" class="checkout-submit">
+                        PLACE ORDER ↗
+                    </button>
+
+
+                    <button
+                        type="button"
+                        id="backToBag"
+                        class="continue-btn"
+                    >
+                        BACK TO BAG
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+<!-- ORDER CONFIRMATION -->
+<section class="confirmation-section" id="confirmationSection" hidden>
+
+    <div class="confirmation-container">
+
+        <p class="section-label">KOLE'S COFFEE® / ORDER CONFIRMED</p>
+
+        <div class="confirmation-icon">✓</div>
+
+        <h1>IT'S A<br>COFFEE THING.</h1>
+
+        <p class="confirmation-message">
+            Your order has been placed successfully.
+            We're glad you chose KOLE'S.
+        </p>
+
+        <div class="confirmation-details">
+
+            <p>ORDER REFERENCE</p>
+            <h2 id="confirmationOrderId">KOL-00000000</h2>
+
+            <p>ORDER PLACED BY</p>
+            <h3 id="confirmationCustomerName">Customer Name</h3>
+
+            <p>PAYMENT METHOD</p>
+<h3 id="confirmationPaymentMethod">CASH ON DELIVERY</h3>
+
+            <div id="confirmationSummary"></div>
+
+            <div class="confirmation-total">
+                <span>ORDER TOTAL</span>
+                <strong id="confirmationTotal">₹0</strong>
+            </div>
+
+        </div>
+
+        <button type="button" id="backHomeBtn">
+            BACK TO HOME ↗
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- SHOPPING CART -->
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="cart-header">
+
+            <div>
+
+                <span class="section-number">
+                    KOLE'S COFFEE / YOUR ORDER
+                </span>
+
+                <h2>YOUR BAG<span>.</span></h2>
+
+            </div>
+
+            <button id="closeCart" class="close-cart">
+                ✕
+            </button>
+
+        </div>
+
+
+        <div id="cartItems" class="cart-items">
+
+            <p class="empty-cart">
+                YOUR BAG IS LOOKING EMPTY.
+            </p>
+
+        </div>
+
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+
+                <span>SUBTOTAL</span>
+
+                <strong id="cartTotal">₹0</strong>
+
+            </div>
+
+
+            <button class="continue-btn" id="continueShopping">
+                KEEP EXPLORING ↗
+            </button>
+
+
+            <button class="checkout-btn" id="checkoutBtn">
+                PROCEED TO CHECKOUT ↗
+            </button>
+
+
+            <p>
+                GOOD COFFEE IS JUST A FEW CLICKS AWAY.
+            </p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
